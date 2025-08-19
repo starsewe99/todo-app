@@ -21,7 +21,7 @@ todo-app/
 
 #Installation&Usage
 1.Clone this repository
-git clone https://github.com/your-username/todo-app.git
+git clone https://github.com/starsewe99/todo-app.git
 2.Navigate into the project folder:
 cd todo-app
 3.Open index.html in your browser 
