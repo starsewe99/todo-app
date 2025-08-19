@@ -1,0 +1,30 @@
+Web Docs - localStorage
+https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+
+JavaScript Array Methods
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+
+JavaScript Events
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
